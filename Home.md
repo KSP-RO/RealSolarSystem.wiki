@@ -12,3 +12,6 @@ Dependencies
 
 *one of Real Solar System Textures (2048,4096 or 8192) [Github Link](https://github.com/KSP-RO/RSS-Textures)
 
+Alternate Textures
+[Pap's ScaledRSS-Textures](https://github.com/pap1723/ScaledRSS-Textures)
+
