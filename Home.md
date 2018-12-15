@@ -15,3 +15,5 @@ Dependencies
 Alternate Textures
 [Pap's ScaledRSS-Textures](https://github.com/pap1723/ScaledRSS-Textures)
 
+Modifying axial tilt is now possible and show in https://github.com/LunaMultiplayer/TiltEm
+
