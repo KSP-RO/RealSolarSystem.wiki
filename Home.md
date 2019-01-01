@@ -25,6 +25,8 @@ https://github.com/Kopernicus/Kopernicus/releases/tag/release-1.3.1-7
 *Modular Flight Integrator  [Github Link](https://github.com/sarbian/ModularFlightIntegrator)
 
 *one of Real Solar System Textures (2048,4096 or 8192) [Github Link](https://github.com/KSP-RO/RSS-Textures)
+https://github.com/KSP-RO/RSS-Textures/releases
+![](https://cdn.discordapp.com/attachments/331813459417235457/529499046180814860/unknown.png)
 
 Alternate Textures
 [Pap's ScaledRSS-Textures](https://github.com/pap1723/ScaledRSS-Textures)
