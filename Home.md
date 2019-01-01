@@ -26,7 +26,16 @@ https://github.com/Kopernicus/Kopernicus/releases/tag/release-1.3.1-7
 
 *one of Real Solar System Textures (2048,4096 or 8192) [Github Link](https://github.com/KSP-RO/RSS-Textures)
 https://github.com/KSP-RO/RSS-Textures/releases
+
 ![](https://cdn.discordapp.com/attachments/331813459417235457/529499046180814860/unknown.png)
+
+Install RSS
+
+![](https://cdn.discordapp.com/attachments/331813459417235457/529499573262221333/unknown.png)
+
+End result should look like this:
+
+![](https://cdn.discordapp.com/attachments/331813459417235457/529500022283304974/unknown.png)
 
 Alternate Textures
 [Pap's ScaledRSS-Textures](https://github.com/pap1723/ScaledRSS-Textures)
