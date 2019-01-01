@@ -14,6 +14,10 @@ https://forum.kerbalspaceprogram.com/index.php?/topic/50533-15x-module-manager-3
 
 ![](https://cdn.discordapp.com/attachments/331813459417235457/529494123699372052/unknown.png)
 
+Run KSP once and then leave the game after it finishes loading.
+
+![](https://cdn.discordapp.com/attachments/331813459417235457/529495127652040714/unknown.png)
+
 *Kopernicus Planetary System Modifier  [Github Link](https://github.com/Kopernicus/Kopernicus)
 
 *Modular Flight Integrator  [Github Link](https://github.com/sarbian/ModularFlightIntegrator)
