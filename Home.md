@@ -8,7 +8,7 @@ Dependencies
 
 https://forum.kerbalspaceprogram.com/index.php?/topic/50533-15x-module-manager-311-november-12th-2018-its-dangerous-to-go-alone-take-those-cats-with-you/
 
-https://cdn.discordapp.com/attachments/331813459417235457/529493508755685398/unknown.png
+![https://cdn.discordapp.com/attachments/331813459417235457/529493508755685398/unknown.png](https://cdn.discordapp.com/attachments/331813459417235457/529493508755685398/unknown.png)
 
 *Kopernicus Planetary System Modifier  [Github Link](https://github.com/Kopernicus/Kopernicus)
 
