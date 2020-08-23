@@ -1,5 +1,7 @@
 Welcome to the RealSolarSystem wiki!
 
+The real wiki is [in the original repo](https://github.com/NathanKell/RealSolarSystem/wiki)
+
 Make sure you get a texture pack!
 
 Dependencies
@@ -41,4 +43,3 @@ Alternate Textures
 [Pap's ScaledRSS-Textures](https://github.com/pap1723/ScaledRSS-Textures)
 
 Modifying axial tilt is now possible and show in https://github.com/LunaMultiplayer/TiltEm
-
