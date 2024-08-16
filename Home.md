@@ -1,4 +1,4 @@
-Welcome to the Real Solar System (RSS) mod wiki for Kerbal Space Program (KSP)!
+Welcome to the wiki of the Real Solar System mod (RSS) for Kerbal Space Program (KSP)!
 
 ### [List of Pages](https://github.com/KSP-RO/RealSolarSystem/wiki/_pages)
 
