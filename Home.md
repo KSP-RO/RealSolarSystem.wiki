@@ -1,6 +1,6 @@
-Welcome to the Real Solar System (RSS) wiki for Kerbal Space Program (KSP)!
+Welcome to the Real Solar System (RSS) mod wiki for Kerbal Space Program (KSP)!
 
-https://github.com/KSP-RO/RealSolarSystem/wiki/_pages
+### [List of Pages](https://github.com/KSP-RO/RealSolarSystem/wiki/_pages)
 
 This mod does NOT provide n-body physics or axial tilt, look to [Principia](https://github.com/mockingbirdnest/Principia/) for that.
 
