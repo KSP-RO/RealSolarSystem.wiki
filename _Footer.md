@@ -1,0 +1,1 @@
+Kerbal Space Program RSS. Join the [discord server](https://discord.gg/gz2sbBGMK7) for support.
