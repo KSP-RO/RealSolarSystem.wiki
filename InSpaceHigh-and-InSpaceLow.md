@@ -18,8 +18,8 @@ More information about science values can be found on [RP0 wiki] (https://github
 Charon is usually not displayed, but can be included by removing a z from the line with zbody=Charon 
 
 
-|=====
 | *Body*     |*FlyingHigh*|*Atmosphere*|*InSpaceHigh*(RSS)|*InSpaceHigh*(RP1)
+| ---        | ---        | ---        | ---              | ---
 | *Mercury*  | (27km)     | Nil        | 2,000km          | 2,500km
 | *Venus*    |  22km      | 150km      | 2,000km          | 6,000km
 | *Earth*    |  50km      | 140km      | 35,786km         | 35,786km
@@ -45,7 +45,6 @@ Charon is usually not displayed, but can be included by removing a z from the li
 | Triton     | (7km)      | 120km      | 80km             | 1,500km
 | *Pluto*    | (18km)     | 130km      | 100km            | 1,200km
 | Charon*    | (1km)      | Nil        | 5km              | 600km
-|====
 
 *Outside of SOI so very difficult or nearly impossible to get space high data
 
