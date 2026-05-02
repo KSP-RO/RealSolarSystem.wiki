@@ -1,4 +1,5 @@
-Note: This is fairly out of date, an up to date version can be found on the RP-1 wiki. (https://github.com/KSP-RO/RP-1/wiki/Science-Body-Information)
+> [!NOTE]
+> This is fairly out of date, an up to date version can be found on the RP-1 wiki. (https://github.com/KSP-RO/RP-1/wiki/Science-Body-Information)
 
 ---
 
